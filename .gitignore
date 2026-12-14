@@ -1,0 +1,6 @@
+# 凭据不进库
+creds/
+.secrets/
+*.env
+!.env.example
+node_modules/

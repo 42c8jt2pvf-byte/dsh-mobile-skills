@@ -1,0 +1,33 @@
+# NOTICE — 第三方来源
+
+本库为原创文本，**schema 与部分设计思路**借鉴以下 MIT 许可项目。各项目版权归原作者。
+
+## ghost-in-the-droid/android-agent
+
+- URL: https://github.com/ghost-in-the-droid/android-agent
+- License: MIT
+- 借鉴内容：`skill-schema-v2` 字段设计（fingerprint / trust / skill_class / data_access）、`popup_detectors` 模式、registry `index.json` 形态。
+- 未复制其代码或技能数据。
+
+## amit-nayar/android-adb-skill
+
+- URL: https://github.com/amit-nayar/android-adb-skill
+- License: MIT
+- 借鉴内容：通用 ADB 技能拆分为多个 `SKILL.md` 的组织方式。
+- 未复制其正文。
+
+## M-China/mcd-mcp-server
+
+- URL: https://github.com/M-China/mcd-mcp-server
+- License: 见上游
+- 引用内容：麦当劳中国官方 MCP 端点 `https://mcp.mcd.cn` 及调用方式说明。
+
+## hujjun/mcd-saver-strategist
+
+- URL: https://github.com/hujjun/mcd-saver-strategist
+- License: 见上游
+- 借鉴内容：券池聚合 + 官方核价 + 凑单比较的流程顺序。
+
+## 其他
+
+`HowToLiveBetter`（https://github.com/eternity4719/HowToLiveBetter）的“成本 / 收益 / 证据等级 / 出处”写法启发了技能内的判断节，未复制内容。

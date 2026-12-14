@@ -1,0 +1,74 @@
+{
+  "schema": "dsh-mobile-skills/1",
+  "generated_at": "2026-12-14T23:30:00+08:00",
+  "skill_count": 7,
+  "note": "线上技能库索引。DSH/弱模型先读本文件，命中后按需拉取 path 指向的 SKILL.md。",
+  "skills": [
+    {
+      "name": "app-ops",
+      "display_name": "APP 操作总入口",
+      "app_package": null,
+      "path": "skills/app-ops/SKILL.md",
+      "trust": "verified",
+      "verified_at": "2026-12-14",
+      "capabilities": ["按需加载", "探索流程", "回写手册"],
+      "status": "active"
+    },
+    {
+      "name": "common",
+      "display_name": "通用操作层",
+      "app_package": null,
+      "path": "skills/common/SKILL.md",
+      "trust": "verified",
+      "verified_at": "2026-12-14",
+      "capabilities": ["状态分类", "弹窗处理", "搜索翻页返回", "停止条件"],
+      "status": "active"
+    },
+    {
+      "name": "bilibili",
+      "display_name": "哔哩哔哩",
+      "app_package": "tv.danmaku.bili",
+      "path": "skills/bilibili/SKILL.md",
+      "trust": "verified",
+      "verified_at": "2026-12-14",
+      "capabilities": ["刷视频", "进全屏", "搜索", "弹幕开关"],
+      "status": "active"
+    },
+    {
+      "name": "taobao",
+      "display_name": "淘宝",
+      "app_package": "com.taobao.taobao",
+      "path": "skills/taobao/SKILL.md",
+      "trust": "unverified",
+      "verified_at": null,
+      "capabilities": ["领券", "跨店满减凑单", "价保退差"],
+      "status": "draft"
+    },
+    {
+      "name": "pinduoduo",
+      "display_name": "拼多多",
+      "app_package": "com.xunmeng.pinduoduo",
+      "path": "skills/pinduoduo/SKILL.md",
+      "trust": "unverified",
+      "verified_at": null,
+      "capabilities": ["百亿补贴", "多多支付立减", "拼单", "价保"],
+      "status": "draft"
+    },
+    {
+      "name": "mcdonalds",
+      "display_name": "麦当劳",
+      "app_package": "com.mcdonalds.app",
+      "path": "skills/mcdonalds/SKILL.md",
+      "trust": "unverified",
+      "verified_at": null,
+      "capabilities": ["券池聚合", "官方核价", "凑单", "外送比价"],
+      "status": "draft"
+    }
+  ],
+  "sources": {
+    "schema_borrowed_from": "https://github.com/ghost-in-the-droid/android-agent (MIT) docs/skill-schema-v2.md",
+    "generic_adb_skills": "https://github.com/amit-nayar/android-adb-skill (MIT)",
+    "mcd_mcp": "https://github.com/M-China/mcd-mcp-server",
+    "mcd_coupon_impl": "https://github.com/hujjun/mcd-saver-strategist"
+  }
+}
