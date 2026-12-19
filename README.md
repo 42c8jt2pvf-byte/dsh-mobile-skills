@@ -42,4 +42,4 @@ skills/_template/SKILL.md   新建手册的模板
 
 本库的 schema 借鉴了 [android-agent](https://github.com/ghost-in-the-droid/android-agent)（MIT）的 `skill-schema-v2`，见 [NOTICE](NOTICE)。
 
-代码与文本：MIT，见 [LICENSE](LICENSE)。
+代码与文本：Apache-2.0，见 [LICENSE](LICENSE)。
